@@ -33,7 +33,7 @@ itertools = "0.13.0"
 schemars = "0.8.21"
 fancy-regex = "0.13.0"
 anyhow = "1.0.86"
-thiserror = "1.0.63"
+thiserror = "2.0.20"
 flume = "0.11.0"
 reqwest = { version = "0.12.7", features = ["blocking"] }
 
